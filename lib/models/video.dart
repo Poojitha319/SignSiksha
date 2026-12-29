@@ -13,7 +13,7 @@ class Video {
     return Video(
       id: json['id'],
       title: json['title'],
-      videoUrl: json['video'],
+      videoUrl: json['file'],
     );
   }
 }

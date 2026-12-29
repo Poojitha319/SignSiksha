@@ -41,7 +41,7 @@ class _UploadVideoScreenState extends State<UploadVideoScreen> {
     String baseUrl = getBaseUrl();
     var request = http.MultipartRequest(
       'POST',
-      Uri.parse('$baseUrl/media/upload-video'),
+      Uri.parse('$baseUrl/media/upload-video/'),
     );
     request.files.add(await http.MultipartFile.fromPath('file', _videoFile!.path));
 
